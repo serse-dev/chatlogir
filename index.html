@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chat Logger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>💬 Chat Logger</h2>
+
+  <div id="chat"></div>
+
+  <select id="command">
+    <option value="Chat">Chat</option>
+    <option value="Delete">Delete</option>
+    <option value="Edit">Edit</option>
+    <option value="Pin">Pin</option>
+    <option value="Spam">Spam</option>
+  </select>
+
+  <input type="text" id="inputText" placeholder="Enter command (e.g. Hello or Hello Hi)" />
+  <button onclick="handleCommand()">Run Command</button>
+  <button onclick="resetChat()">🗑 Clear Chat</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
